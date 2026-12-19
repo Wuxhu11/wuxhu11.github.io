@@ -112,13 +112,13 @@
   contents:
     - title: Graduate Admission Committee Member
       items:
-        - School of Smart Governance, Renmin University of China — 2026
+        - School of Smart Governance, <font color=Blue>Renmin University of China</font> — 2026
     - title: Doctoral Student Thesis Advisory Committee (TAC) Member
       items: 
         - Nanyang Technical University, Singapore
     - title: Doctoral Dissertation Review Expert (Cyberspace Security) — 2026
       items: 
-        - Appointed by the Academic Degrees Committee of the State Council and administered by the China Academic Degrees and Graduate Education Development Center (CDGDC), Ministry of Education
+        - Appointed by the <font color=Blue>Academic Degrees Committee of the State Council</font> and administered by the China Academic Degrees and Graduate Education Development Center (CDGDC), Ministry of Education
 
 
 
