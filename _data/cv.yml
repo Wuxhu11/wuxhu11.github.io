@@ -110,9 +110,9 @@
 - title: Academic Services
   type: nested_list
   contents:
-    - title: Graduate Admission Committee Member
+    - title: Graduate Admission Committee Member — 2026
       items:
-        - School of Smart Governance, <font color=Blue>Renmin University of China</font> — 2026
+        - <font color=Blue>Joint Graduate Program with Zhipu AI and Tencent</font>, School of Smart Governance, <font color=Blue>Renmin University of China</font>
     - title: Doctoral Student Thesis Advisory Committee (TAC) Member
       items: 
         - Nanyang Technical University, Singapore
