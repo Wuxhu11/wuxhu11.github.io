@@ -34,7 +34,7 @@ I am delighted to work with the following talents. Relax a little, try your best
 
 - **Jiayu Huang** (2024)  
   - Topic: *Fine-tuning with LoRA in federated learning*
-  - First-author Paper: In submission
+  - <span style="color:blue">First-author Papers: [Findings of AAMAS 2027](https://warwick.ac.uk/fac/sci/dcs/aamas2027/))</span>
 
 - **Zhengzhong Xie** (2024)  
   - Topic: *Fine-tuning with LoRA in federated learning*
@@ -48,13 +48,7 @@ I am delighted to work with the following talents. Relax a little, try your best
   - Topic: *LLMs*
   - First-author Paper: Working
  
-- **Yunfei Zhang** (2026)  
-  - Topic: *LLMs and Economics*
-  - First-author Paper: Working
- 
-- **Yuhan Jiang** (2026)  
-  - Topic: *LLMs*
-  - First-author Paper: Working
+
 
 
 ### PhD
